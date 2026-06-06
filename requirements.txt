@@ -1,0 +1,4 @@
+python-telegram-bot==21.6
+anthropic==0.40.0
+google-auth==2.35.0
+google-api-python-client==2.155.0
